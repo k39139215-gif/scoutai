@@ -1,3 +1,3 @@
 # ScoutAI Release Notes
 
-- Iteration 2: UI & pipeline polish.
+- Iteration 3: UI & pipeline polish.
